@@ -1,0 +1,32 @@
+ body {
+            font-family: Arial, sans-serif;
+            background: #c05858;
+            color: #111111;
+            margin: 30px;
+        }
+
+        .controls {
+            margin-bottom: 16px;
+        }
+
+        canvas {
+            display: block;
+            border: 1px solid #111111d3;
+            background: #9cb9d6;
+            margin-bottom: 14px;
+        }
+
+        .options {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        button {
+            background: #0044ff;
+            color: #ffffff;
+            border: none;
+            padding: 6px 12px;
+            cursor: pointer;
+        }
